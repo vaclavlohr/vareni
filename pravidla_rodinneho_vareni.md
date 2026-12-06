@@ -9,6 +9,7 @@
 
 - Každý týden zařadit nejméně jedno rybí jídlo k večeři.
 - Ve všední dny k obědu vždy maso nebo ryba.
+- Střídat druhy masa v průběhu týdne i mezi týdny, neupřednostňovat stále stejné zvíře. Vedle hovězího pravidelně zařazovat vepřové, kuřecí a krůtí maso, podle dostupnosti a ceny také králičí, kachní, jehněčí či telecí. Usilovat o nejméně tři různé druhy masa mimo ryby za týden, pokud to umožní dostupnost, rozpočet a využití společných základů. Střídat také druhy ryb mezi týdny.
 - Nejvýše dvě bezmasá hlavní jídla týdně souhrnně za obědy a večeře; bezmasý oběd nejvýše jednou týdně a pouze o víkendu. Ryba se do bezmasých jídel nepočítá.
 - V rámci jednoho týdne se žádné hotové jídlo nesmí opakovat, ani mezi obědy a večeřemi. Samotná výměna přílohy u totožného hlavního pokrmu nestačí. Společný základ lze využít v jiném, skutečně odlišném pokrmu; stejný základ se nesmí opakovat ve dvou po sobě jdoucích obědech ani večeřích.
 - Luštěniny používat pouze jako přílohu nebo doplněk jiného hlavního pokrmu, nikdy jako hlavní základ celého jídla. Neplánovat luštěninové pomazánky ani dipy (včetně hummusu).
