@@ -4,7 +4,7 @@
 
 | Jídlo | Pro koho | Jak plánovat |
 | --- | --- | --- |
-| Oběd | 3 dospělí a 2 děti ve věku 4 a 1 rok | Sytější pokrm. Při využití základu z večeře předem odměřit množství pro všech pět strávníků. |
+| Oběd | Ve středu 2 dospělí a 2 děti ve věku 4 a 1 rok; v pátek 3 dospělí a 2 děti. Ostatní dny zatím podle stávajícího plánu (3 dospělí a 2 děti), není-li upřesněno jinak. | Sytější pokrm. Při využití základu z večeře předem odměřit množství podle skutečného počtu strávníků daného dne. |
 | Večeře | 2 dospělí a 2 děti ve věku 4 a 1 rok | Lehčí jídlo. V pondělí a úterý musí být hotové předem, večer stačí ohřát nebo naservírovat připravené složky. Středeční večeře má jít připravit předem. |
 
 - Každý týden zařadit nejméně jedno rybí jídlo k večeři.
