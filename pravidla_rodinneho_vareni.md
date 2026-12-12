@@ -32,6 +32,8 @@ Nákupní seznam je podklad pro nákup. Přidání do košíku nebo objednání 
 
 ## Výběr potravin a výrobců
 
+- Mléko standardně vybírat plnotučné (zpravidla 3,5 %), pokud je dostupné za dobrou cenu.
+
 **Do budoucích receptů, jídelníčků a nákupních seznamů vybíráme potraviny bez výrobků koncernu AGROFERT a bez výrobků potravinářských firem, které Andrej Babiš přímo či nepřímo ovládá, například přes SynBiol a Hartenberg.** Pro AGROFERT platí tato nákupní preference i po vložení jeho akcií do RSVP TRUST dne 20. února 2026. [Oznámení AGROFERTu](https://www.agrofert.cz/en/events-and-news/agroferts-new-shareholder) · [Přehled společností MMR z října 2026](https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf)
 
 ### Značky a výrobci, které vynecháváme
